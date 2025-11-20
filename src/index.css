@@ -1,0 +1,40 @@
+/* Importar fuentes (Añadir esto en public/index.html o aquí) */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Lato:wght@300;400&display=swap');
+
+/* :root define nuestras variables de color para usar en toda la app */
+:root {
+  --azul-noche: #0D1B2A;
+  --dorado-palido: #E0D4B0;
+  --blanco-hueso: #FAF8F1;
+  --gris-grafito: #333333;
+
+  /* Fuentes */
+  --font-titulos: 'Cormorant Garamond', serif;
+  --font-texto: 'Lato', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-texto);
+  background-color: var(--blanco-hueso);
+  color: var(--gris-grafito);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reseteo básico */
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-titulos);
+  color: var(--azul-noche);
+  margin-top: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

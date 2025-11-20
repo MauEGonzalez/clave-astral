@@ -1,0 +1,68 @@
+.heroSection {
+  /* Usamos 90vh (90% de la altura de la pantalla) en lugar de 100vh
+     para que el usuario intuya que hay más contenido abajo. */
+  height: 90vh;
+  width: 100%;
+
+  /* --- El fondo "Cielo Estrellado" --- */
+  background-color: var(--azul-noche);
+  
+  /* Usamos gradientes radiales para simular estrellas delicadas (CSS puro) */
+  background-image: 
+    radial-gradient(circle at 20% 30%, var(--dorado-palido) 1px, transparent 1px),
+    radial-gradient(circle at 80% 70%, var(--dorado-palido) 1px, transparent 1px),
+    radial-gradient(circle at 50% 50%, var(--blanco-hueso) 1px, transparent 1px),
+    radial-gradient(circle at 10% 80%, var(--blanco-hueso) 1px, transparent 1px),
+    radial-gradient(circle at 90% 10%, var(--dorado-palido) 1px, transparent 1px),
+    radial-gradient(circle at 40% 90%, var(--dorado-palido) 1px, transparent 1px),
+    radial-gradient(circle at 75% 25%, var(--blanco-hueso) 1px, transparent 1px);
+  
+  /* Hacemos que el patrón de estrellas se repita */
+  background-size: 350px 350px;
+  /* ------------------------------------- */
+
+  /* Centramos el contenido (título y subtítulo) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+  /* Para que el texto no se pegue al navbar si la pantalla es muy chica */
+  padding-top: 60px; 
+}
+
+.heroContent {
+  /* Le damos una animación sutil de aparición */
+  animation: fadeIn 2s ease-in-out;
+}
+
+.title {
+  font-family: var(--font-titulos); /* 'Cormorant Garamond' */
+  font-size: 5.5rem; /* ¡Bien grande! */
+  font-weight: 600;
+  color: var(--dorado-palido);
+  margin: 0;
+  /* Un sutil brillo dorado para el texto */
+  text-shadow: 0 0 15px rgba(224, 212, 176, 0.5); 
+}
+
+.subtitle {
+  font-family: var(--font-texto); /* 'Lato' */
+  font-size: 1.5rem;
+  font-weight: 300; /* Delgado, para máxima delicadeza */
+  color: var(--blanco-hueso);
+  margin-top: 0.5rem;
+  opacity: 0.9; /* Un poco transparente */
+}
+
+/* Animación de aparición */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px); /* Empieza 25px abajo */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,33 @@
+.footer {
+  background-color: var(--azul-noche);
+  color: var(--blanco-hueso);
+  padding: 2.5rem 1rem;
+  text-align: center;
+  margin-top: 3rem; /* Empuja el footer hacia abajo */
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem; /* Espacio entre íconos */
+  margin-bottom: 1.5rem;
+}
+
+.socialIcons a {
+  color: var(--blanco-hueso);
+  font-size: 1.8rem; /* Tamaño de los íconos */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Efecto hover dorado y un leve zoom */
+.socialIcons a:hover {
+  color: var(--dorado-palido);
+  transform: scale(1.1);
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--blanco-hueso);
+  opacity: 0.7; /* Texto un poco más sutil */
+}

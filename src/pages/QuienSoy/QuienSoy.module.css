@@ -1,0 +1,6 @@
+.pageContainer {
+  min-height: 75vh;
+  max-width: 900px;
+  margin: 2rem auto; /* Centra el contenido */
+  padding: 1rem;
+}

@@ -1,0 +1,56 @@
+.header {
+  background-color: var(--azul-noche);
+  width: 100%;
+  padding: 0.8rem 2rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  /* z-index: 100;
+  position: fixed; /* Opcional: si la quieres fija arriba */
+  /* top: 0; */ 
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px; /* Centra el contenido en pantallas grandes */
+  margin: 0 auto;
+}
+
+.logoContainer {
+  display: flex; /* Para alinear bien la imagen */
+  align-items: center;
+}
+
+.logo {
+  height: 60px; /* Aumentamos el tamaño, puedes probar con 70px si quieres más */
+  width: auto;
+  border-radius: 50%; /* Esto lo hará un círculo perfecto si la imagen es cuadrada */
+  /* Si el logo no es perfectamente cuadrado, puedes usar un border-radius más pequeño, ej. 10px */
+  /* border-radius: 10px; */ 
+  object-fit: contain; /* Asegura que la imagen se ajuste bien sin cortarse */
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  gap: 2rem; /* Espacio entre links */
+  margin: 0;
+  padding: 0;
+}
+
+.navList a {
+  color: var(--blanco-hueso);
+  font-family: var(--font-texto);
+  font-weight: 400;
+  font-size: 1.1rem;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent; /* Efecto para el hover/active */
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Cuando el link está activo (página actual) o al pasar el mouse */
+.navList a:hover,
+.navList a.active { /* 'active' es la clase de NavLink */
+  color: var(--dorado-palido);
+  border-bottom-color: var(--dorado-palido);
+}
